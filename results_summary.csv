@@ -1,0 +1,4 @@
+model,ARI,penguins outside their cluster's majority species
+"GMM lowest BIC (tied, K=4)",0.7530503157517757,6
+GMM K=3 (tied),0.9603767629012692,5
+K-means k=3,0.7928369051321087,29
